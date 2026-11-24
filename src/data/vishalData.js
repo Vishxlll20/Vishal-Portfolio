@@ -110,7 +110,7 @@ export const VISHAL_DATA = {
     {
       group: 'AI & Agents',
       color: '#a3e635',
-      items: ['Generative AI', 'LangChain', 'LangGraph', 'RAG'],
+      items: ['Generative AI', 'LangChain', 'LangGraph', 'RAG', 'LLMs', 'YOLO', 'OpenCV', 'TensorFlow', 'PyTorch', 'CNNs', 'Object Detection'],
     },
   ],
 
