@@ -38,7 +38,7 @@ export const VISHAL_DATA = {
       subtitle: 'Basic Physics, Chemistry, Maths · Basic Python & Java',
       description:
         'Walking through Kasidih High School built my core analytical habits—learning basic Physics, Chemistry, and Mathematics alongside my first steps in basic Python and Java coding.',
-      highlights: ['Physics, Chemistry & Maths', 'Basic Python', 'Basic Java, Logic & DBMS'],
+      highlights: ['Physics, Chemistry & Maths', 'Python', 'Basic Java, Logic & DBMS'],
     },
     {
       id: 'college',
