@@ -1,0 +1,45 @@
+<div id="portfolio-study" tabindex="0" aria-label="Portfolio motion demo. Scroll to explore the employee portal.">
+  <div class="track"><section class="scene">
+    <header>Vishal Kumar <span>Software &amp; AI Engineer</span></header>
+    <h2>Selected<br><em>work.</em></h2>
+    <div class="back legal"><small>LexAI / Research workspace</small><b>Case library</b><hr><i>Judgments</i><i>Drafts</i><i>Citations</i></div>
+    <div class="back monitor"><small>PulseWatch / Service health</small><b>Systems online</b><div class="pulse"></div></div>
+    <article><small>Tata Steel Foundation</small><h3>Employee portal</h3><div class="glass"><strong>1,700+</strong><small>employees served</small></div><p>An internal workspace connecting five modules in one portal.</p></article>
+    <button type="button">Explore the portal ↓</button>
+  </section></div>
+</div>
+<style>
+#portfolio-study{height:460px;overflow:auto;position:relative;container-type:inline-size;background:#171921;color:#faf4ed;font:15px system-ui;overscroll-behavior:contain}
+#portfolio-study *{box-sizing:border-box}#portfolio-study .track{height:850px}#portfolio-study .scene{height:460px;position:sticky;top:0;overflow:hidden;isolation:isolate;background:radial-gradient(ellipse at 90% 70%,#513449,transparent 65%),#171921}
+#portfolio-study header{padding:18px 5%;display:flex;justify-content:space-between;border-bottom:1px solid #ffffff30}#portfolio-study header span{font-size:12px}
+#portfolio-study h2{position:absolute;top:70px;left:5%;margin:0;font:clamp(52px,10cqw,94px)/.88 Georgia;color:#fff5eb}#portfolio-study em{color:#ffb8d9}
+#portfolio-study .back,#portfolio-study article{position:absolute;padding:16px;border:1px solid #ffffff55;box-shadow:0 12px 40px #0004}#portfolio-study small{display:block;font:12px system-ui;margin-top:4px}
+#portfolio-study .back{font:bold clamp(18px,4cqw,36px) Georgia;width:36%;height:108px;transition:translate .45s ease-out}.legal{left:40%;top:88px;background:#d4c9ee;color:#282337;transform:rotate(-7deg)}.monitor{right:3%;top:152px;background:#244640;color:#c3ffe1;transform:rotate(6deg)}
+#portfolio-study article{background:linear-gradient(135deg,#efb1ca,#facfd2 48%,#d995b1);color:#301c29;overflow:hidden;transition:translate .35s ease-out}
+#portfolio-study h3{font:clamp(22px,4.5cqw,40px)/1 Georgia;margin:6px 0}#portfolio-study .glass{display:inline-block;padding:8px 15px;border:1px solid #fff9;background:linear-gradient(130deg,#ffffff88,#ffffff22);border-radius:10px;box-shadow:4px 5px 0 #9c597859}
+#portfolio-study strong{font:clamp(24px,6cqw,52px)/1 Georgia}#portfolio-study p{max-width:34ch;font-size:15px}#portfolio-study button{position:absolute;bottom:12px;left:5%;background:#fff4ed;color:#241f26;border:0;border-radius:20px;padding:9px 16px;cursor:pointer}
+</style>
+<style>
+#portfolio-study .scene{background:radial-gradient(ellipse at 65% 48%,#c7cced,transparent 48%),#f2eee8;color:#191925;perspective:850px}
+#portfolio-study header{border-color:#29273935}#portfolio-study h2{top:56px;font-size:clamp(60px,13cqw,122px);color:#242031;letter-spacing:-.075em}#portfolio-study em{color:#904365}
+#portfolio-study .back{height:148px;border-radius:4px;box-shadow:7px 6px #52465f,14px 24px 32px #382a4729;overflow:hidden}
+#portfolio-study .legal{top:90px;left:37%;background:linear-gradient(120deg,#36263d,#634759);color:#fff4e5;transform:rotateY(-21deg) rotateZ(-6deg)}
+#portfolio-study .back b{display:block;margin-top:12px;font:clamp(17px,3.4cqw,34px) Georgia}#portfolio-study .back i{display:inline-block;font:10px system-ui;margin-right:8px}
+#portfolio-study .monitor{top:151px;right:4%;background:#123d37;transform:rotateY(-20deg) rotateZ(4deg)}
+#portfolio-study .pulse{height:42px;background:#9bfcd7;clip-path:polygon(0 67%,23% 67%,29% 43%,33% 78%,39% 3%,44% 80%,51% 60%,66% 60%,71% 38%,75% 65%,100% 65%,100% 71%,74% 71%,71% 48%,67% 66%,52% 66%,43% 90%,39% 21%,34% 90%,29% 54%,24% 73%,0 73%)}
+#portfolio-study article{isolation:isolate;background:linear-gradient(120deg,#48374d,#81546f);color:white;border-radius:5px;box-shadow:6px 6px #452b40,12px 24px 38px #44314444}
+#portfolio-study article:before{content:'People';position:absolute;z-index:-1;left:-.08em;top:30%;font:italic clamp(85px,22cqw,220px)/1 Georgia;letter-spacing:-.08em;color:#ffcddd}
+#portfolio-study .glass{position:absolute;left:51%;top:32%;max-width:46%;padding:14px 8px;color:#fff;background:linear-gradient(130deg,#ffffff39,#59374d55);backdrop-filter:blur(8px);border-radius:3px;box-shadow:5px -3px #eac4d688,9px -6px #c19aaf66}
+#portfolio-study article p{position:absolute;bottom:8px;left:16px;max-width:70%;margin:0;color:white;background:#51394de6;padding:6px}
+#portfolio-study button{background:#261d2a;color:#fff}
+</style>
+<script>
+(()=>{
+ const root=document.getElementById('portfolio-study'), card=root.querySelector('article'),button=root.querySelector('button'),layers=[...root.querySelectorAll('.back'),card], reduced=matchMedia('(prefers-reduced-motion: reduce)').matches;
+ function render(){let t=root.scrollTop/(root.scrollHeight-root.clientHeight);t=Math.max(0,Math.min(1,t));const p=t*t*(3-2*t);
+ card.style.left=(19-18*p)+'%';card.style.width=(55+43*p)+'%';card.style.top=(234-177*p)+'px';card.style.height=(148+192*p)+'px';card.style.transform='rotateY('+(-12+12*p)+'deg) rotateZ('+(-3+3*p)+'deg)';card.querySelector('.glass').style.transform='scale('+(0.76+.45*p)+') rotateY('+(-18+18*p)+'deg)';layers.slice(0,2).forEach((el,i)=>{el.style.opacity=1-p;el.style.marginLeft=(-35*p*(1-i))+'px';el.style.marginRight=(-35*p*i)+'px'});card.querySelector('p').style.opacity=Math.max(0,2*p-1);button.textContent=t>.5?'Back to gallery ↑':'Explore the portal ↓';}
+ root.addEventListener('scroll',render,{passive:true});button.onclick=()=>root.scrollTo({top:root.scrollTop>195?0:390,behavior:reduced?'instant':'smooth'});
+ root.onpointermove=e=>{if(reduced||root.scrollTop>160)return;const b=root.getBoundingClientRect();layers.forEach((el,i)=>{el.style.translate=((e.clientX-b.left)/b.width-.5)*(i+1)*9+'px '+((e.clientY-b.top)/b.height-.5)*(i+1)*5+'px'})};
+ root.onpointerleave=()=>layers.forEach(el=>el.style.translate='0px 0px');render();
+})();
+</script>
