@@ -238,7 +238,7 @@ export function playHeroIntro() {
     { y: 24, opacity: 0 },
     {
       y: 0,
-      opacity: 1,
+      opacity: 0.8,
       duration: 0.9,
       stagger: 0.1,
       ease: 'power3.out',
